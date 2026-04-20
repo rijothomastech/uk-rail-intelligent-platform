@@ -1,0 +1,20 @@
+{
+  "input_dim": 14,
+  "max_len": 13,
+  "feature_names": [
+    "day_of_week",
+    "is_weekend",
+    "actual_travel_time_to_next",
+    "hour_of_day",
+    "is_peak_hour",
+    "is_holiday",
+    "station_index",
+    "is_first_station",
+    "is_last_station",
+    "previous_arrival_delay",
+    "cumulative_delay",
+    "prev_delay_1",
+    "prev_delay_2",
+    "station_day_interaction"
+  ]
+}

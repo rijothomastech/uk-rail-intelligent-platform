@@ -1,0 +1,245 @@
+[
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Reduce Stansted Express services to 2 per hour as a last resort, terminate short of destination only if advertised, and may divert via Stratford or Seven Sisters with proper notice.",
+    "conditions": {
+      "line": "Stansted Express",
+      "service_pattern": "4 per hour",
+      "commercial_objective": "Avoid cancelling services to prevent passengers from missing flights and incurring rebooking fees.",
+      "controller_action": "Reduce to 2 per hour with 8 coaches, round trips to cut out late running, terminate short only if advertised, may divert via Stratford or Seven Sisters with notice.",
+      "comments": "Only terminate short of destination if advertised at start of journey. Prefer not to cancel services."
+    },
+    "action_required": "Reduce services to 2 per hour, terminate short of destination only if advertised, and may divert via Stratford or Seven Sisters with proper notice.",
+    "tags": [
+      "railway",
+      "contingency",
+      "Stansted Express"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Skip stops between Bishops Stortford \u2013 Liverpool Street and terminate at Bishops Stortford for Line West Anglia Outer Service Pattern 2 in peaks",
+    "conditions": {
+      "line": "West Anglia Outer",
+      "service_pattern": "2",
+      "additional_services": "Cambridges",
+      "peak_hours": true,
+      "commercial_objective": "Heavy commuter use, off peak leisure travel"
+    },
+    "action_required": "Skip stops between Bishops Stortford \u2013 Liverpool Street and terminate at Bishops Stortford. Services may divert via Stratford subject to driver route knowledge.",
+    "tags": [
+      "commuter",
+      "leisure",
+      "diversion"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Hertford East services can terminate at Broxbourne if running in excess of 15 minutes late. If less than 15 late can run through to HFE and run semi fast up road.",
+    "conditions": {
+      "line": "West Anglia Inner",
+      "service_pattern": "2 Hertford East, 2 Bishops Stortford \u2013 Stratford",
+      "additional_services": "additional in peaks",
+      "commercial_objective": "Heavy commuter use"
+    },
+    "action_required": "Skip stops, Round trips to cut out late running. Request bus replacement at Broxbourne for cancelled services. Add special stop orders to Lea Valley services.",
+    "tags": [
+      "commuter",
+      "peak hours",
+      "service termination",
+      "bus replacement",
+      "special stop orders"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Ensure continuity of service on the Romford - Upminster line",
+    "conditions": {
+      "line": "Romford \u2013 Upminster",
+      "service_pattern": "2 per hour",
+      "commercial_objective": "Shuttle link to C2C"
+    },
+    "action_required": "Avoid cancellations if possible. Implement round trips to cut out late running.",
+    "tags": [
+      "service disruption",
+      "shuttle link",
+      "local bus route"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Line: Southminster Services - Every 40 minutes off peak, through workings to/from London in peak. Commercial Objective: Local shuttle link from Wickford. Controller Action: Round trips to cut out late running. Comments: Conductors on most services.",
+    "conditions": {},
+    "action_required": "Round trips to cut out late running",
+    "tags": [
+      "Southminster Services",
+      "Wickford",
+      "Conductors"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Implement a Witham to Braintree shuttle as soon as possible.",
+    "conditions": {
+      "line": "Braintree Line",
+      "service_pattern": "Hourly plus more frequent in peaks",
+      "commercial_objective": "Growing commuter community",
+      "shopping_outlet": "Braintree Freeport",
+      "controller_action": "Implement a Witham to Braintree shuttle as soon as possible.",
+      "off_peak_conditions": "Terminate short to achieve right time running for through services if running more than 15 minutes late",
+      "peak_conditions": "Only terminate short if no other option exists and return up road service will leave Braintree more than 5 minutes late",
+      "additional_notes": "Running a shuttle on branch has an affect on the Southend Line due to shared resources. SDO required on 12 car service. Very high density commuter branch."
+    },
+    "action_required": "Implement a Witham to Braintree shuttle",
+    "tags": [
+      "shuttle service",
+      "commuter community",
+      "peak hours"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Line: Clacton/ Colchester to Liverpool Street",
+    "conditions": {
+      "service_pattern": "Hourly plus more frequent in peaks",
+      "commercial_objective": "Important commuter and off peak leisure market",
+      "controller_action": "Can run Colchester to Clacton shuttle with Thorpe to Walton shuttle. Skip stops if required. Round trips to cut out late running. Terminate short if required",
+      "comments": "Only hourly on Clacton services. Running fast between Hythe and Colchester North saves 12 mins in running time. A frequent bus service operates from the main road at Colchester North to Colchester Town/Centre"
+    },
+    "action_required": "Running fast between Hythe and Colchester North to save time",
+    "tags": [
+      "commuter market",
+      "off peak leisure market"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Line: Harwich Town to Liverpool Street - Terminate at Harwich International for shuttle service with peak through workings and cruise ship connections.",
+    "conditions": {
+      "service_pattern": "Hourly shuttle on branch with some peak through workings, also some cruise ship workings",
+      "commercial_objective": "Important commuter and off peak leisure market",
+      "comments": "4 coaches only at Mistley, Wrabness, Dovercourt and Harwich Town",
+      "connection": "Connection with ships/Cruise sailings at Harwich International"
+    },
+    "action_required": "Terminate at Harwich International",
+    "tags": [
+      "commuter market",
+      "leisure market",
+      "cruise ship connections"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Line: Felixstowe Line - Service Pattern: Hourly - Commercial Objective: Local commuter and shoppers to Ipswich",
+    "conditions": {},
+    "action_required": "Round trips to cut out late running. If service is covered by buses, Westerfield is to be served by taxis or by placing a stop order on a Lowestoft service if appropriate.",
+    "tags": [
+      "Felixstowe Line",
+      "Hourly",
+      "Local commuter",
+      "Ipswich"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Hold Cambridge to Ipswich service at Ipswich if LST to NRW service is running late and due to arrive within 5 minutes",
+    "conditions": {
+      "line": "Cambridge to Ipswich",
+      "service_pattern": "Hourly",
+      "commercial_objective": "Regular pattern with need to protect peaks",
+      "controller_action": "No hold on connection",
+      "comments": "Very tight service with limited infrastructure"
+    },
+    "action_required": "Hold Cambridge service at Ipswich due to head way to Stowmarket",
+    "tags": [
+      "regulation policy"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "In the event of severe late running on Regional Services Peterborough Line, consider terminating at Ely on Down services.",
+    "conditions": {
+      "line": "Regional Services Peterborough Line",
+      "service_pattern": "1 every other hour",
+      "commercial_objective": "Fairly heavy flow of customers to/from Peterborough to connect into East Coast and East Midlands Trains and Cross Country services",
+      "controller_action": "Consider terminating at Ely on Down services",
+      "comments": "East Midlands Trains services are unable to call Whittlesea with more than 2 car train as their units are not fitted with SDO"
+    },
+    "action_required": "Consider terminating at Ely on Down services",
+    "tags": [
+      "severe late running",
+      "termination at Ely"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Line: Regional Services - Lowestoft to Ipswich on East Suffolk Line (ESL). Service Pattern is Hourly. Commercial Objective is to address local loadings doubling during summer months. Controller Action is to consider turning at Beccles or Saxmundham. Comments highlight the need to monitor late running to prevent delays, especially on long sections of single line. Time recovery is challenging due to a large amount of open/user worked crossings.",
+    "conditions": {},
+    "action_required": "Consider turning at Beccles or Saxmundham",
+    "tags": [
+      "Regional Services",
+      "East Suffolk Line",
+      "Summer Loadings",
+      "Late Running",
+      "Time Recovery"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Alternative routing and diversion of services for Norwich to Yarmouth/ Lowestoft line during peak traffic and heavy summer loadings",
+    "conditions": {
+      "line": "Norwich to Yarmouth/ Lowestoft",
+      "service_pattern": "Hourly",
+      "commercial_objective": "Local peak traffic to/from Norwich, mainline feeder traffic, double summer loadings on Yarmouth route, heavy Summer Saturday loadings with through passengers",
+      "controller_action": "Alternative routing to Yarmouth, divert Lowestoft services to Yarmouth, road passengers to/from Lowestoft",
+      "comments": "Unable to provide alternative road transport at Berney Arms or Buckenham, unable to serve Berney Arms or Buckenham during hours of darkness"
+    },
+    "action_required": "Implement alternative routing and diversion as necessary",
+    "tags": [
+      "peak traffic",
+      "summer loadings",
+      "diversion",
+      "alternative routing"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Line: Norwich to Sheringham. Service Pattern: Hourly. Commercial Objective: Local peak traffic to/from Norwich. Some mainline feeder traffic. Summer loadings on route double. Relatively heavy local flows (i.e. Sheringham \u2013 Cromer) particularly in summer. Controller Action: Able to terminate Wroxham/North Walsham or Cromer. Comments: Very short platform at Sheringham \u2013 two cars only, if using 3 car 170 one coach must be locked OOU at Cromer",
+    "conditions": {},
+    "action_required": "Able to terminate Wroxham/North Walsham or Cromer",
+    "tags": [
+      "Norwich",
+      "Sheringham",
+      "peak traffic",
+      "summer loadings"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "railway contingency",
+    "rule_summary": "Line: Norwich to Cambridge, Service Pattern: Hourly, Commercial Objective: Local peak traffic to/from Cambridge",
+    "conditions": {
+      "restricted_platform_length": true,
+      "staffed_early_turn": true
+    },
+    "action_required": "Controller able to terminate Wymondham, Attleborough, Thetford or Ely. Passengers from Ely can transfer to/from FCC or Cross Country or Stagecoach East Midlands services.",
+    "tags": [
+      "peak traffic",
+      "platform restrictions"
+    ],
+    "source": "docx"
+  }
+]

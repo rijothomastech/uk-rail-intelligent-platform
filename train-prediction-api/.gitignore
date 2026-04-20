@@ -1,0 +1,61 @@
+# Python Bytecode and Caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+.env/
+
+# Environment Variables
+.env
+.env.*
+
+# PyCharm Specific
+.idea/
+*.iml
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Logs and Debug Files
+*.log
+*.pid
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# mypy, Pyre, Pytype
+.mypy_cache/
+.pyre/
+.pytype/
+
+# VS Code Settings (Optional, if you use VS Code alongside)
+.vscode/
+
+# Coverage Reports
+htmlcov/
+.coverage
+coverage.xml
+*.cover
+
+# Testing Artifacts
+.tox/
+.nox/
+.pytest_cache/
+
+# Dependencies
+pip-log.txt
+pip-delete-this-directory.txt
+
+# FastAPI Static or Temp Files (if any)
+static/
+media/

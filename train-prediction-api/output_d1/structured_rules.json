@@ -1,0 +1,1452 @@
+[
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Train operations and service recovery instructions for Company",
+    "conditions": {},
+    "action_required": "Follow the instructions provided in this standard",
+    "tags": [
+      "train operations",
+      "service recovery"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "railway contingency",
+    "rule_summary": "Consistency of train service is facilitated by the Control framework",
+    "conditions": {},
+    "action_required": "Follow the Control framework to ensure consistency of train service",
+    "tags": [
+      "train service",
+      "Control framework"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "The company has several processes to deal with service disruption. Disruption can range from",
+    "conditions": {},
+    "action_required": "Follow the designated processes for handling service disruptions.",
+    "tags": [
+      "railway",
+      "contingency",
+      "service disruption"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Actions to be taken to manage service disruption in whichever form it takes",
+    "conditions": {},
+    "action_required": "Implement the contingency plan outlined in this document",
+    "tags": [
+      "service disruption",
+      "contingency management"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Timetable Appendix for Service Disruption",
+    "conditions": {},
+    "action_required": "Follow the guidelines outlined in the Timetable Appendix for Service Disruption in case of any service disruptions.",
+    "tags": [
+      "Railway",
+      "Service Disruption"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Service recovery post incident for Network Rail Anglia Route Operating",
+    "conditions": {},
+    "action_required": "Implement service recovery techniques",
+    "tags": [
+      "railway",
+      "contingency",
+      "service recovery",
+      "Network Rail",
+      "Anglia Route Operating"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "This document must be read in conjunction with the Timetable Appendix for Service Disruption",
+    "conditions": {},
+    "action_required": "Read the Timetable Appendix for Service Disruption",
+    "tags": [
+      "railway contingency",
+      "service disruption"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "AICC and the depot Service Delivery Managers at Ilford and Norwich.",
+    "conditions": {},
+    "action_required": "Coordinate with AICC and the depot Service Delivery Managers at Ilford and Norwich in case of contingency situations.",
+    "tags": [
+      "AICC",
+      "Depot Service Delivery Managers",
+      "Ilford",
+      "Norwich"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Determining which sets/units can remain in service without affecting service provision on following days",
+    "conditions": {},
+    "action_required": "Identify sets/units that can remain in service without impacting service provision",
+    "tags": [
+      "railway",
+      "contingency",
+      "service provision"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "A balance must be struck between recovering the service and ensuring that any after affects",
+    "conditions": {},
+    "action_required": "Striking a balance between recovering the service and addressing any after effects",
+    "tags": [
+      "recovery",
+      "after effects"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Requests for service thinning received from the Network Rail Route Control manager",
+    "conditions": {},
+    "action_required": "Implement service thinning as requested",
+    "tags": [
+      "Network Rail",
+      "Route Control",
+      "Service Thinning"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Service Recovery principles must be applied where applicable to ensure franchise",
+    "conditions": {},
+    "action_required": "Apply Service Recovery principles",
+    "tags": [
+      "Service Recovery",
+      "Franchise"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Prefer short form services over canceling services",
+    "conditions": {},
+    "action_required": "Control must",
+    "tags": [
+      "railway",
+      "contingency"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Ensure that all other possibilities have been explored before cancelling services.",
+    "conditions": {},
+    "action_required": "Control must",
+    "tags": [
+      "cancellation",
+      "exploration"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Ensure that services cancelled have stops covered by following services to ensure no disruptions",
+    "conditions": {},
+    "action_required": "Cover stops of cancelled services with following services",
+    "tags": [
+      "railway",
+      "contingency",
+      "service disruption"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "railway contingency policy",
+    "rule_summary": "If service run fast next suitable train to",
+    "conditions": {},
+    "action_required": "take the next suitable train",
+    "tags": [
+      "service speed",
+      "train schedule"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Train service contingency plans contained in Network Rail Anglia Route Operating Instruction",
+    "conditions": {},
+    "action_required": "Follow the contingency plans outlined in the Network Rail Anglia Route Operating Instruction in case of service disruptions",
+    "tags": [
+      "Train service",
+      "Contingency plans",
+      "Network Rail",
+      "Anglia Route"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "railway contingency",
+    "rule_summary": "AICC-05 should be observed. These plans include train service, customer service and staff",
+    "conditions": {},
+    "action_required": "observe AICC-05",
+    "tags": [
+      "train service",
+      "customer service",
+      "staff"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Effort should be made to avoid short formations",
+    "conditions": {
+      "shortage": "of rolling stock"
+    },
+    "action_required": "In the event of a shortage of rolling stock, take necessary measures to minimize short formations",
+    "tags": [
+      "railway",
+      "contingency",
+      "short formations"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Short forms should apply as detailed in the Timetable Appendix",
+    "conditions": {},
+    "action_required": "Refer to the Timetable Appendix for details",
+    "tags": [
+      "railway",
+      "contingency",
+      "timetable"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "In the event of train crew shortage, the Train Service Manager will ensure that the duty train is properly staffed.",
+    "conditions": {
+      "trigger": "train crew shortage"
+    },
+    "action_required": "Train Service Manager to ensure proper staffing of duty train",
+    "tags": [
+      "train crew shortage",
+      "staffing",
+      "duty train"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Branch lines with limited resource to provide the service will have a specific arrangement",
+    "conditions": {},
+    "action_required": "Implement specific arrangement for branch lines with limited resources",
+    "tags": [
+      "branch lines",
+      "limited resources"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Consistency with the Service Recovery Code of Practice",
+    "conditions": {},
+    "action_required": "Follow the guidelines outlined in the Service Recovery Code of Practice",
+    "tags": [
+      "Railway",
+      "Service Recovery"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Rescue of a unit during peak hours SX of 0700-1000 and 1600-2000 is not allowed",
+    "conditions": {
+      "peak_hours": [
+        "0700-1000",
+        "1600-2000"
+      ],
+      "day_of_week": "SX"
+    },
+    "action_required": "Do not rescue a unit during peak hours on SX",
+    "tags": [
+      "rescue",
+      "peak hours",
+      "SX"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "During train service suspension, passengers must use local buses.",
+    "conditions": {},
+    "action_required": "Use local buses",
+    "tags": [
+      "train service suspension",
+      "passenger transportation"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "In the case of a resource problem, an alternative bus service using 2 buses will be ordered",
+    "conditions": {},
+    "action_required": "Order alternative bus service using 2 buses",
+    "tags": [
+      "resource problem",
+      "bus service"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "In the case of a resource problem, an alternative bus service using 2 buses will be ordered",
+    "conditions": {},
+    "action_required": "Order alternative bus service using 2 buses",
+    "tags": [
+      "resource problem",
+      "bus service"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "The bus service provided by the Rail Replacement Bus supplier will not stop at Westerfield",
+    "conditions": {},
+    "action_required": "Passengers should be aware that the bus service will not stop at Westerfield",
+    "tags": [
+      "Rail Replacement Bus",
+      "Westerfield"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Passengers at stations served by local bus services can call a taxi via the help point phone",
+    "conditions": {
+      "station_type": "served by local bus services"
+    },
+    "action_required": "Passengers can call a taxi via the help point phone",
+    "tags": [
+      "railway",
+      "contingency",
+      "transportation"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Special stop order on an appropriate Lowestoft service",
+    "conditions": {},
+    "action_required": "Recovery",
+    "tags": [
+      "stop order",
+      "Lowestoft service"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Rescue will be attempted at the first opportunity",
+    "conditions": {},
+    "action_required": "Rescue attempt may lead to certain outcomes",
+    "tags": [
+      "rescue",
+      "contingency"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Cancellation of services on another Rural route in order to provide the necessary DMU",
+    "conditions": {},
+    "action_required": "Provide the necessary DMU by cancelling services on another Rural route",
+    "tags": [
+      "railway",
+      "contingency",
+      "DMU"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency",
+    "rule_summary": "Rescue would be usually be attempted by utilising the next departure onto the branch.",
+    "conditions": {},
+    "action_required": "Attempt rescue by utilising the next departure onto the branch",
+    "tags": [
+      "rescue",
+      "departure",
+      "branch"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Engineering work should not prevent access to depot / stabling",
+    "conditions": {},
+    "action_required": "Ensure that engineering work does not block access to depot / stabling areas",
+    "tags": [
+      "engineering work",
+      "depot access",
+      "stabling access"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Incidents must be reported to operations management team at the driver\u2019s home depot.",
+    "conditions": {},
+    "action_required": "Report incidents to operations management team",
+    "tags": [
+      "incident reporting",
+      "operations management"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Special stop orders must be issued for company services when necessary",
+    "conditions": {},
+    "action_required": "Issuing special stop orders",
+    "tags": [
+      "railway",
+      "contingency",
+      "special stop order"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Authorization required from Train Service Manager for specific trains",
+    "conditions": {},
+    "action_required": "Obtain authority from Train Service Manager",
+    "tags": [
+      "authorization",
+      "Train Service Manager"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "railway contingency",
+    "rule_summary": "The connectional policy aims to ensure that trains which have booked connections with other trains are able to make their connections on time.",
+    "conditions": {},
+    "action_required": "Train operators must communicate any delays or disruptions to ensure that passengers can make their connections.",
+    "tags": [
+      "train connections",
+      "timeliness"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Services are managed to minimise the effect on the customer.",
+    "conditions": {},
+    "action_required": "Assist the customer",
+    "tags": [
+      "customer satisfaction",
+      "service management"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Causing secondary damage to the punctuality of other services",
+    "conditions": {},
+    "action_required": "Full details of the connectional",
+    "tags": [
+      "punctuality",
+      "secondary damage"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Matrix are contained within the Timetable Appendix for Service Disruption section C.",
+    "conditions": {},
+    "action_required": "Refer to the Timetable Appendix for Service Disruption section C for matrix information.",
+    "tags": [
+      "Railway",
+      "Service Disruption"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Sufficient customers must be on the train to make a connection",
+    "conditions": {
+      "minimum_customers": 5,
+      "service_type": "DMU services"
+    },
+    "action_required": "Ensure at least 5 customers are on the train before departure",
+    "tags": [
+      "connection",
+      "customer satisfaction"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Customers must not see the connecting service leave the station (unless it is an up mainline)",
+    "conditions": {},
+    "action_required": "Customers must be informed and guided appropriately to prevent them from seeing the connecting service leave the station",
+    "tags": [
+      "customer service",
+      "station management"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Minimise knock-on delays to other services and customers",
+    "conditions": {},
+    "action_required": "Minimise delays and disruptions to prevent knock-on effects",
+    "tags": [
+      "customer service",
+      "service efficiency"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Connections held longer than stipulated in this procedure must be authorised and logged",
+    "conditions": {},
+    "action_required": "Authorisation and logging of connections held longer than stipulated",
+    "tags": [
+      "authorisation",
+      "logging"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Mainline services to Liverpool St will not be held for connections from branch line services",
+    "conditions": {},
+    "action_required": "Mainline services to Liverpool St will not wait for branch line services to arrive before departing",
+    "tags": [
+      "railway",
+      "contingency",
+      "connections"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Additional conditions for Rural Services",
+    "conditions": {},
+    "action_required": "Follow the additional conditions for Rural Services",
+    "tags": [
+      "Rural Services",
+      "Contingency Policy"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Rural Services will depart right time unless the Station team inform the Conductor",
+    "conditions": {},
+    "action_required": "Depart right time unless informed by Station team",
+    "tags": [
+      "Rural Services",
+      "Station team",
+      "Conductor"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Rural services will be held only if a request is received from the conductor on the incoming",
+    "conditions": {},
+    "action_required": "Hold rural services only upon request from the conductor on the incoming",
+    "tags": [
+      "rural services",
+      "conductor request"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Ensure there are at least 5 customers onboard a train to allow a connecting service",
+    "conditions": {
+      "train_status": "running",
+      "customer_count": ">= 5"
+    },
+    "action_required": "Allow the connecting service to proceed",
+    "tags": [
+      "railway",
+      "contingency",
+      "connecting service"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Station staff must inform Control if they hold a connection in the connectional matrix",
+    "conditions": {
+      "staff_role": "station staff",
+      "connection_status": "hold"
+    },
+    "action_required": "inform Control",
+    "tags": [
+      "connectional matrix",
+      "staff communication"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Connection that is to be held beyond the times shown in this document must be authorised",
+    "conditions": {},
+    "action_required": "Authorization required",
+    "tags": [
+      "railway",
+      "contingency",
+      "authorization"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Station staff MUST NOT make unauthorised connections",
+    "conditions": {},
+    "action_required": "Control in advance",
+    "tags": [
+      "unauthorised connections",
+      "station staff"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Negative impact on the wider service",
+    "conditions": {},
+    "action_required": "Take appropriate measures to mitigate the impact on the wider service",
+    "tags": [
+      "railway",
+      "contingency",
+      "service impact"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Arrangements for customers with broken connections",
+    "conditions": {},
+    "action_required": "Provide assistance and alternative travel options to customers with broken connections",
+    "tags": [
+      "customer service",
+      "travel arrangements"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Late running customers arriving at all company connecting stations where a service",
+    "conditions": {},
+    "action_required": "Provide assistance and alternative travel options",
+    "tags": [
+      "late running customers",
+      "connecting stations",
+      "alternative travel options"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "If a train is due to depart within one hour, customers will be expected to wait for that service.",
+    "conditions": {},
+    "action_required": "Wait for the departing train",
+    "tags": [
+      "train delay",
+      "customer service"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "If wait for the next service is more than 60 minutes, customers should be offered alternative",
+    "conditions": {
+      "wait_time": "> 60 minutes"
+    },
+    "action_required": "Offer alternative",
+    "tags": [
+      "customer service",
+      "contingency plan"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Customers must catch the next service if services are more frequent than hourly",
+    "conditions": {},
+    "action_required": "Customers must catch the next service",
+    "tags": [
+      "railway",
+      "contingency"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Available service and alternative transport will not be offered.",
+    "conditions": {},
+    "action_required": "No alternative transport or service will be provided in case of contingency.",
+    "tags": [
+      "railway",
+      "contingency",
+      "transport"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Hold specific buses outside of the guidelines in the connectional matrix",
+    "conditions": {},
+    "action_required": "Required",
+    "tags": [
+      "buses",
+      "connectional matrix"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Delays for connections due to late buses are allocated to the company unless the root cause is identified",
+    "conditions": {
+      "cause": "late buses"
+    },
+    "action_required": "Allocate delays to the company",
+    "tags": [
+      "delays",
+      "connections",
+      "late buses"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "railway_contingency",
+    "rule_summary": "No hold policy on Train to Bus Connections except last train to bus",
+    "conditions": {},
+    "action_required": "No hold allowed except for last train to bus connections",
+    "tags": [
+      "train to bus connections",
+      "last train"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Connectional delays will be treated as a reactionary delay to the original incident.",
+    "conditions": {},
+    "action_required": "Delays over",
+    "tags": [
+      "railway",
+      "contingency",
+      "delays"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "railway contingency",
+    "rule_summary": "Unauthorized connection",
+    "conditions": {},
+    "action_required": "will be treated as an unauthorised connection",
+    "tags": [
+      "railway",
+      "contingency"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "No formalised policy for holding company services to connect with other",
+    "conditions": {},
+    "action_required": "Develop a formalised policy for holding company services to connect with other",
+    "tags": [
+      "railway",
+      "contingency",
+      "company services"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Delays occurring to company services will initially be attributed to the operators' trains.",
+    "conditions": {},
+    "action_required": "Operators must address and resolve delays to company services caused by their trains.",
+    "tags": [
+      "railway",
+      "contingency",
+      "delays",
+      "operators"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Catering services provided on the Norwich to London Loco Hauled Coaching",
+    "conditions": {},
+    "action_required": "Ensure catering services are available and operational during the journey",
+    "tags": [
+      "catering services",
+      "Norwich to London",
+      "Loco Hauled Coaching"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Stock (LHCS) services and on the Stansted Express service. Changes to either of these",
+    "conditions": {},
+    "action_required": "Follow the contingency plan in case of changes to LHCS services or Stansted Express service",
+    "tags": [
+      "railway",
+      "contingency",
+      "service changes"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Service groups must be communicated to the relevant catering team as soon as is practicable",
+    "conditions": {},
+    "action_required": "Communicate service groups to catering team promptly",
+    "tags": [
+      "communication",
+      "catering",
+      "timeliness"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Catering teams are allowed to adjust/amend their resources",
+    "conditions": {},
+    "action_required": "Catering teams can make necessary changes to their resources as needed",
+    "tags": [
+      "catering",
+      "resources"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "When it is necessary to use a loco hauled set without a catering vehicle only a trolley service",
+    "conditions": {},
+    "action_required": "Implement a trolley service",
+    "tags": [
+      "loco hauled set",
+      "catering vehicle",
+      "trolley service"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Norwich have no booked catering provision and where a Class 321 unit is being used to cover",
+    "conditions": {},
+    "action_required": "Ensure alternative catering provision is made for passengers",
+    "tags": [
+      "catering provision",
+      "Class 321 unit"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "No catering provision for LHCS service",
+    "conditions": {},
+    "action_required": "No catering services to be provided for LHCS service",
+    "tags": [
+      "railway",
+      "contingency",
+      "catering"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Special attention/priority must be given to the watering of catering vehicles during times of",
+    "conditions": {},
+    "action_required": "Ensure catering vehicles are properly watered during times of need",
+    "tags": [
+      "catering vehicles",
+      "watering",
+      "priority"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "railway contingency policy",
+    "rule_summary": "During school term time, some of the company services which are already busy also carry a",
+    "conditions": {},
+    "action_required": "Implement measures to manage increased passenger demand during school term time",
+    "tags": [
+      "school term time",
+      "passenger demand"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "During a service disruption, all trains detailed in the Timetable Appendix for Section D are already busy.",
+    "conditions": {},
+    "action_required": "Ensure alternative transportation is provided for affected passengers.",
+    "tags": [
+      "service disruption",
+      "timetable appendix",
+      "busy trains"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Trains provide services and transport students to and from school/college",
+    "conditions": {},
+    "action_required": "Ensure safe and efficient transportation of passengers, including students",
+    "tags": [
+      "railway",
+      "contingency",
+      "transportation",
+      "students"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Trains should not be short-formed or cancelled if at all possible in term time.",
+    "conditions": {},
+    "action_required": "Avoid short-forming or cancelling trains during term time.",
+    "tags": [
+      "railway",
+      "contingency",
+      "term time"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "When Customer Service Level 2 (CSL2) is declared during disruption, customers with",
+    "conditions": {},
+    "action_required": "follow the guidelines and instructions provided by Customer Service Level 2 (CSL2)",
+    "tags": [
+      "customer service level 2",
+      "disruption"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Applies to Intercity services between London and Norwich on all days of the week",
+    "conditions": {
+      "service_type": "Intercity",
+      "origin": "London",
+      "destination": "Norwich",
+      "days_of_week": "all"
+    },
+    "action_required": "Follow the contingency plan outlined in this policy",
+    "tags": [
+      "Intercity services",
+      "London-Norwich route"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Restrictions only apply to the main leg of the journey using the Intercity service.",
+    "conditions": {},
+    "action_required": "Comply with restrictions on the main leg of the journey using the Intercity service.",
+    "tags": [
+      "railway",
+      "contingency"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Arrangements must remain in place for the first 90 minutes of disruption or until CSL2",
+    "conditions": {},
+    "action_required": "Maintain arrangements for 90 minutes or until CSL2 is reached",
+    "tags": [
+      "railway",
+      "contingency",
+      "disruption"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "If it is not possible to hold a Lowestoft service at Ipswich for a late running service",
+    "conditions": {},
+    "action_required": "Find alternative solutions to accommodate the late running service",
+    "tags": [
+      "railway",
+      "contingency",
+      "service delay"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Customers for the Bury line should be routed via Stowmarket when the connection is to be",
+    "conditions": {},
+    "action_required": "Route customers via Stowmarket for the Bury line",
+    "tags": [
+      "Bury line",
+      "Stowmarket"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Customers with severed connections should be re-routed if possible",
+    "conditions": {},
+    "action_required": "If re-routing is not possible, customers should be...",
+    "tags": [
+      "customer service",
+      "severed connections"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Passengers should proactively seek out the next service to their destination upon arrival if it is within one",
+    "conditions": {},
+    "action_required": "Passengers must seek out the next service to their destination",
+    "tags": [
+      "railway",
+      "contingency",
+      "passengers"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Customers should be advised of their next service and offered other help where necessary",
+    "conditions": {},
+    "action_required": "Advise customers of their next service and offer help as needed",
+    "tags": [
+      "customer service",
+      "contingency planning"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "If a following service is more than sixty minutes away or in cases of having had to",
+    "conditions": {},
+    "action_required": "Take appropriate contingency measures",
+    "tags": [
+      "railway",
+      "contingency",
+      "service delay"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "If a later train connection is severed, alternative transport should be considered.",
+    "conditions": {},
+    "action_required": "Consider alternative transport",
+    "tags": [
+      "train connection",
+      "alternative transport"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Conductor should always contact Control to advise the numbers of",
+    "conditions": {},
+    "action_required": "contact Control",
+    "tags": [
+      "Conductor",
+      "Control"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Customers wishing to make a connection should have the transport waiting for them.",
+    "conditions": {},
+    "action_required": "Ensure that the transport is waiting for customers making connections.",
+    "tags": [
+      "connection",
+      "transport",
+      "waiting"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "In extreme circumstances where customers are stranded due to train service disruption",
+    "conditions": {},
+    "action_required": "Provide assistance and support to stranded customers",
+    "tags": [
+      "train service disruption",
+      "customer assistance"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Offering overnight hotel accommodation for good customer service",
+    "conditions": {},
+    "action_required": "May be desirable",
+    "tags": [
+      "customer service",
+      "accommodation"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Out berthing of units may become necessary if any of the company stabling points are unavailable.",
+    "conditions": {},
+    "action_required": "Berthing of units",
+    "tags": [
+      "railway",
+      "contingency",
+      "stabling points"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency",
+    "rule_summary": "Contingency plan for intense booked service from Ilford Car Sheds",
+    "conditions": {},
+    "action_required": "Implement contingency plan",
+    "tags": [
+      "Ilford Car Sheds",
+      "intense booked service"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Arrivals/departures from Ilford is available in the Timetable Appendix for Service Disruption",
+    "conditions": {},
+    "action_required": "Refer to the Timetable Appendix for information on arrivals/departures from Ilford during service disruption",
+    "tags": [
+      "Ilford",
+      "Timetable",
+      "Service Disruption"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Timetable Appendix for Service Disruption",
+    "conditions": {},
+    "action_required": "Refer to the timetable appendix for guidance during service disruptions",
+    "tags": [
+      "Railway",
+      "Service Disruption"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Train service Contingency Plans and Instructions",
+    "conditions": {
+      "event_type": "Service disruption",
+      "severity": "Major"
+    },
+    "action_required": "Implement contingency plans as outlined in the policy",
+    "tags": [
+      "Railway",
+      "Contingency",
+      "Train service"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Removal of out-of-date Service Management Principles",
+    "conditions": {},
+    "action_required": "Remove out-of-date Service Management Principles",
+    "tags": [
+      "railway",
+      "contingency",
+      "service management"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Review of document for devolution of services to MTR",
+    "conditions": {},
+    "action_required": "Review document",
+    "tags": [
+      "MTR",
+      "devolution"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Addition of Connectional policy due to withdrawal of SM",
+    "conditions": {},
+    "action_required": "Implement Connectional policy",
+    "tags": [
+      "railway contingency",
+      "SM withdrawal"
+    ],
+    "source": "pdf"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Reduce Stansted Express services to 2 per hour as a last resort, terminate short of destination only if advertised, and may divert via Stratford or Seven Sisters with proper notice.",
+    "conditions": {
+      "line": "Stansted Express",
+      "service_pattern": "4 per hour",
+      "commercial_objective": "Avoid cancelling services to prevent passengers from missing flights and incurring rebooking fees.",
+      "controller_action": "Reduce to 2 per hour with 8 coaches, round trips to cut out late running, terminate short only if advertised, may divert via Stratford or Seven Sisters with notice.",
+      "comments": "Only terminate short of destination if advertised at start of journey. Prefer not to cancel services."
+    },
+    "action_required": "Reduce services to 2 per hour, terminate short of destination only if advertised, and may divert via Stratford or Seven Sisters with proper notice.",
+    "tags": [
+      "railway",
+      "contingency",
+      "Stansted Express"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Skip stops between Bishops Stortford \u2013 Liverpool Street and terminate at Bishops Stortford for Line West Anglia Outer Service Pattern 2 in peaks",
+    "conditions": {
+      "line": "West Anglia Outer",
+      "service_pattern": "2",
+      "additional_services": "Cambridges",
+      "peak_hours": true,
+      "commercial_objective": "Heavy commuter use, off peak leisure travel"
+    },
+    "action_required": "Skip stops between Bishops Stortford \u2013 Liverpool Street and terminate at Bishops Stortford. Services may divert via Stratford subject to driver route knowledge.",
+    "tags": [
+      "commuter",
+      "leisure",
+      "diversion"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Hertford East services can terminate at Broxbourne if running in excess of 15 minutes late. If less than 15 late can run through to HFE and run semi fast up road.",
+    "conditions": {
+      "line": "West Anglia Inner",
+      "service_pattern": "2 Hertford East, 2 Bishops Stortford \u2013 Stratford",
+      "additional_services": "additional in peaks",
+      "commercial_objective": "Heavy commuter use"
+    },
+    "action_required": "Skip stops, Round trips to cut out late running. Request bus replacement at Broxbourne for cancelled services. Add special stop orders to Lea Valley services.",
+    "tags": [
+      "commuter",
+      "peak hours",
+      "service termination",
+      "bus replacement",
+      "special stop orders"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Ensure continuity of service on the Romford - Upminster line",
+    "conditions": {
+      "line": "Romford \u2013 Upminster",
+      "service_pattern": "2 per hour",
+      "commercial_objective": "Shuttle link to C2C"
+    },
+    "action_required": "Avoid cancellations if possible. Implement round trips to cut out late running.",
+    "tags": [
+      "service disruption",
+      "shuttle link",
+      "local bus route"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Line: Southminster Services - Every 40 minutes off peak, through workings to/from London in peak. Commercial Objective: Local shuttle link from Wickford. Controller Action: Round trips to cut out late running. Comments: Conductors on most services.",
+    "conditions": {},
+    "action_required": "Round trips to cut out late running",
+    "tags": [
+      "Southminster Services",
+      "Wickford",
+      "Conductors"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Implement a Witham to Braintree shuttle as soon as possible.",
+    "conditions": {
+      "line": "Braintree Line",
+      "service_pattern": "Hourly plus more frequent in peaks",
+      "commercial_objective": "Growing commuter community",
+      "shopping_outlet": "Braintree Freeport",
+      "controller_action": "Implement a Witham to Braintree shuttle as soon as possible.",
+      "off_peak_conditions": "Terminate short to achieve right time running for through services if running more than 15 minutes late",
+      "peak_conditions": "Only terminate short if no other option exists and return up road service will leave Braintree more than 5 minutes late",
+      "additional_notes": "Running a shuttle on branch has an affect on the Southend Line due to shared resources. SDO required on 12 car service. Very high density commuter branch."
+    },
+    "action_required": "Implement a Witham to Braintree shuttle",
+    "tags": [
+      "shuttle service",
+      "commuter community",
+      "peak hours"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Line: Clacton/ Colchester to Liverpool Street",
+    "conditions": {
+      "service_pattern": "Hourly plus more frequent in peaks",
+      "commercial_objective": "Important commuter and off peak leisure market",
+      "controller_action": "Can run Colchester to Clacton shuttle with Thorpe to Walton shuttle. Skip stops if required. Round trips to cut out late running. Terminate short if required",
+      "comments": "Only hourly on Clacton services. Running fast between Hythe and Colchester North saves 12 mins in running time. A frequent bus service operates from the main road at Colchester North to Colchester Town/Centre"
+    },
+    "action_required": "Running fast between Hythe and Colchester North to save time",
+    "tags": [
+      "commuter market",
+      "off peak leisure market"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Line: Harwich Town to Liverpool Street - Terminate at Harwich International for shuttle service with peak through workings and cruise ship connections.",
+    "conditions": {
+      "service_pattern": "Hourly shuttle on branch with some peak through workings, also some cruise ship workings",
+      "commercial_objective": "Important commuter and off peak leisure market",
+      "comments": "4 coaches only at Mistley, Wrabness, Dovercourt and Harwich Town",
+      "connection": "Connection with ships/Cruise sailings at Harwich International"
+    },
+    "action_required": "Terminate at Harwich International",
+    "tags": [
+      "commuter market",
+      "leisure market",
+      "cruise ship connections"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Line: Felixstowe Line - Service Pattern: Hourly - Commercial Objective: Local commuter and shoppers to Ipswich",
+    "conditions": {},
+    "action_required": "Round trips to cut out late running. If service is covered by buses, Westerfield is to be served by taxis or by placing a stop order on a Lowestoft service if appropriate.",
+    "tags": [
+      "Felixstowe Line",
+      "Hourly",
+      "Local commuter",
+      "Ipswich"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Hold Cambridge to Ipswich service at Ipswich if LST to NRW service is running late and due to arrive within 5 minutes",
+    "conditions": {
+      "line": "Cambridge to Ipswich",
+      "service_pattern": "Hourly",
+      "commercial_objective": "Regular pattern with need to protect peaks",
+      "controller_action": "No hold on connection",
+      "comments": "Very tight service with limited infrastructure"
+    },
+    "action_required": "Hold Cambridge service at Ipswich due to head way to Stowmarket",
+    "tags": [
+      "regulation policy"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "In the event of severe late running on Regional Services Peterborough Line, consider terminating at Ely on Down services.",
+    "conditions": {
+      "line": "Regional Services Peterborough Line",
+      "service_pattern": "1 every other hour",
+      "commercial_objective": "Fairly heavy flow of customers to/from Peterborough to connect into East Coast and East Midlands Trains and Cross Country services",
+      "controller_action": "Consider terminating at Ely on Down services",
+      "comments": "East Midlands Trains services are unable to call Whittlesea with more than 2 car train as their units are not fitted with SDO"
+    },
+    "action_required": "Consider terminating at Ely on Down services",
+    "tags": [
+      "severe late running",
+      "termination at Ely"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Line: Regional Services - Lowestoft to Ipswich on East Suffolk Line (ESL). Service Pattern is Hourly. Commercial Objective is to address local loadings doubling during summer months. Controller Action is to consider turning at Beccles or Saxmundham. Comments highlight the need to monitor late running to prevent delays, especially on long sections of single line. Time recovery is challenging due to a large amount of open/user worked crossings.",
+    "conditions": {},
+    "action_required": "Consider turning at Beccles or Saxmundham",
+    "tags": [
+      "Regional Services",
+      "East Suffolk Line",
+      "Summer Loadings",
+      "Late Running",
+      "Time Recovery"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Alternative routing and diversion of services for Norwich to Yarmouth/ Lowestoft line during peak traffic and heavy summer loadings",
+    "conditions": {
+      "line": "Norwich to Yarmouth/ Lowestoft",
+      "service_pattern": "Hourly",
+      "commercial_objective": "Local peak traffic to/from Norwich, mainline feeder traffic, double summer loadings on Yarmouth route, heavy Summer Saturday loadings with through passengers",
+      "controller_action": "Alternative routing to Yarmouth, divert Lowestoft services to Yarmouth, road passengers to/from Lowestoft",
+      "comments": "Unable to provide alternative road transport at Berney Arms or Buckenham, unable to serve Berney Arms or Buckenham during hours of darkness"
+    },
+    "action_required": "Implement alternative routing and diversion as necessary",
+    "tags": [
+      "peak traffic",
+      "summer loadings",
+      "diversion",
+      "alternative routing"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "Railway Contingency Policy",
+    "rule_summary": "Line: Norwich to Sheringham. Service Pattern: Hourly. Commercial Objective: Local peak traffic to/from Norwich. Some mainline feeder traffic. Summer loadings on route double. Relatively heavy local flows (i.e. Sheringham \u2013 Cromer) particularly in summer. Controller Action: Able to terminate Wroxham/North Walsham or Cromer. Comments: Very short platform at Sheringham \u2013 two cars only, if using 3 car 170 one coach must be locked OOU at Cromer",
+    "conditions": {},
+    "action_required": "Able to terminate Wroxham/North Walsham or Cromer",
+    "tags": [
+      "Norwich",
+      "Sheringham",
+      "peak traffic",
+      "summer loadings"
+    ],
+    "source": "docx"
+  },
+  {
+    "policy_type": "railway contingency",
+    "rule_summary": "Line: Norwich to Cambridge, Service Pattern: Hourly, Commercial Objective: Local peak traffic to/from Cambridge",
+    "conditions": {
+      "restricted_platform_length": true,
+      "staffed_early_turn": true
+    },
+    "action_required": "Controller able to terminate Wymondham, Attleborough, Thetford or Ely. Passengers from Ely can transfer to/from FCC or Cross Country or Stagecoach East Midlands services.",
+    "tags": [
+      "peak traffic",
+      "platform restrictions"
+    ],
+    "source": "docx"
+  }
+]

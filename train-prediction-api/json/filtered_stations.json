@@ -1,0 +1,128 @@
+[
+  {
+    "name": "BETHNAL GREEN",
+    "longname.name_alias": "Bethnal Green Rail Station",
+    "alpha3": "\\N",
+    "tiploc": "BET",
+    "acronym": "BTHNLGR"
+  },
+  {
+    "name": "CHELMSFORD",
+    "longname.name_alias": "Chelmsford Rail Station",
+    "alpha3": "\\N",
+    "tiploc": "CHM",
+    "acronym": "CHLMSFD"
+  },
+  {
+    "name": "COLCHESTER",
+    "longname.name_alias": "Colchester Rail Station",
+    "alpha3": "\\N",
+    "tiploc": "COL",
+    "acronym": "CLCHSTR"
+  },
+  {
+    "name": "DISS",
+    "longname.name_alias": "Diss Rail Station",
+    "alpha3": "\\N",
+    "tiploc": "DIS",
+    "acronym": "DISS"
+  },
+  {
+    "name": "FOREST GATE JN",
+    "longname.name_alias": "\\N",
+    "alpha3": "\\N",
+    "tiploc": "FOG",
+    "acronym": "FRSTGTJ"
+  },
+  {
+    "name": "GIDEA PARK",
+    "longname.name_alias": "Gidea Park Rail Station",
+    "alpha3": "\\N",
+    "tiploc": "GDP",
+    "acronym": "GIDEAPK"
+  },
+  {
+    "name": "HAUGHLEY JN",
+    "longname.name_alias": "\\N",
+    "alpha3": "\\N",
+    "tiploc": "SMK",
+    "acronym": "HAGHLYJ"
+  },
+  {
+    "name": "ILFORD",
+    "longname.name_alias": "Ilford Rail Station",
+    "alpha3": "\\N",
+    "tiploc": "IFD",
+    "acronym": "ILFORD"
+  },
+  {
+    "name": "IPSWICH",
+    "longname.name_alias": "Ipswich Rail Station",
+    "alpha3": "\\N",
+    "tiploc": "IPS",
+    "acronym": "IPSWICH"
+  },
+  {
+    "name": "LIVERPOOL STREET LONDON",
+    "longname.name_alias": "London Liverpool Street Rail Station",
+    "alpha3": "LIVERPOOL STREET",
+    "tiploc": "LST",
+    "acronym": "LIVST"
+  },
+  {
+    "name": "MANNINGTREE",
+    "longname.name_alias": "Manningtree Rail Station",
+    "alpha3": "DEDHAM VALE",
+    "tiploc": "MNG",
+    "acronym": "MANNGTR"
+  },
+  {
+    "name": "MARKS TEY",
+    "longname.name_alias": "Marks Tey Rail Station",
+    "alpha3": "\\N",
+    "tiploc": "MKT",
+    "acronym": "MRKSTEY"
+  },
+  {
+    "name": "MARYLAND",
+    "longname.name_alias": "Maryland Rail Station",
+    "alpha3": "\\N",
+    "tiploc": "MYL",
+    "acronym": "MRYLAND"
+  },
+  {
+    "name": "NORWICH",
+    "longname.name_alias": "Norwich Rail Station",
+    "alpha3": "\\N",
+    "tiploc": "NRW",
+    "acronym": "NRCH"
+  },
+  {
+    "name": "SHENFIELD",
+    "longname.name_alias": "Shenfield Rail Station",
+    "alpha3": "\\N",
+    "tiploc": "SNF",
+    "acronym": "SHENFLD"
+  },
+  {
+    "name": "STOWMARKET",
+    "longname.name_alias": "Stowmarket Rail Station",
+    "alpha3": "\\N",
+    "tiploc": "SMK",
+    "acronym": "STWMRKT"
+  },
+  {
+    "name": "STRATFORD",
+    "longname.name_alias": "Stratford (London) Rail Station",
+    "alpha3": "\\N",
+    "tiploc": "SRA",
+    "acronym": "STFD"
+  },
+  {
+    "name": "WITHAM",
+    "longname.name_alias": "Witham (Essex) Rail Station",
+    "alpha3": "\\N",
+    "tiploc": "WTM",
+    "acronym": "WITHAME"
+  }
+]

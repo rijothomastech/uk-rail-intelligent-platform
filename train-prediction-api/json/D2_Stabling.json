@@ -1,0 +1,184 @@
+
+[
+    {
+        "plan_name": "GE CONTINGENCY PLAN: ILFORD LONDON END EXIT BLOCKED",
+        "period": "MORNING DEPARTURES",
+        "entries": []
+    },
+    {
+        "plan_name": "GE CONTINGENCY PLAN: ILFORD LONDON END EXIT BLOCKED",
+        "period": "AFTERNOON DEPARTURES",
+        "entries": [
+            {
+                "train_code": "5N28",
+                "departure_time": "14+35",
+                "origin_destination": "ICS-LV",
+                "stock": "(8 car 321)",
+                "notes": "diverted via Seven Kings platform 3 (reverse)"
+            },
+            {
+                "train_code": "5K64",
+                "departure_time": "15+15",
+                "origin_destination": "ICS-LV",
+                "stock": "(4 car 321)",
+                "notes": "retimed to depart ICS 16+06 to Southend Victoria to attach to IL216 there (if crew permits). Results in 1K64 15:55 LST – SOV being caped."
+            },
+            {
+                "train_code": "5N38",
+                "departure_time": "15+25",
+                "origin_destination": "ICS-LV",
+                "stock": "(8 car 321)",
+                "notes": "diverted via Seven Kings platform 3 (reverse)"
+            },
+            {
+                "train_code": "5F32",
+                "departure_time": "15+35",
+                "origin_destination": "ICS-LV",
+                "stock": "(8 car 317)",
+                "notes": "retimed to depart ICS 1641 to Shenfield: 1F32 1617 LV-Witham to start Shenfield 1641"
+            },
+            {
+                "train_code": "5F36",
+                "departure_time": "15+55",
+                "origin_destination": "ICS-LV",
+                "stock": "(8 car 321)",
+                "notes": "diverted via Seven Kings plat 3 (reverse)"
+            },
+            {
+                "train_code": "5J44",
+                "departure_time": "16+46",
+                "origin_destination": "ICS-LV",
+                "stock": "(8 car 321)",
+                "notes": "retimed to depart ICS country end 1728 to Shenfield: 1J44 1722 LV-Southminster to start Shenfield 1746"
+            },
+            {
+                "train_code": "5Y30",
+                "departure_time": "16+56",
+                "origin_destination": "ICS-LV",
+                "stock": "(12 car 360)",
+                "notes": "retimed to depart ICS country end 1749 to Chelmsford: 1Y30 1738 LV-Ipswich to start Chelmsford at 1812"
+            },
+            {
+                "train_code": "5A86",
+                "departure_time": "18+46",
+                "origin_destination": "ICS-LV",
+                "stock": "(8 car 321)",
+                "notes": "diverted via Seven Kings platform 3 (reverse)"
+            }
+        ]
+    },
+    {
+        "plan_name": "GE CONTINGENCY PLAN: ILFORD COUNTRY END EXIT BLOCKED",
+        "period": "MORNING DEPARTURES",
+        "entries": [
+            {
+                "train_code": "5F05",
+                "departure_time": "05+18",
+                "origin_destination": "ICS-Witham",
+                "stock": "(8 car 360)",
+                "notes": "diverted via Ilford platform 4 (reverse)"
+            },
+            {
+                "train_code": "5J04",
+                "departure_time": "05+28",
+                "origin_destination": "ICS-Shenfield",
+                "stock": "(12 car 321)",
+                "notes": "reduce to eight cars and diverted via Ilford platform 4 (reverse)"
+            }
+        ]
+    },
+    {
+        "plan_name": "GE CONTINGENCY PLAN: ILFORD COUNTRY END EXIT BLOCKED",
+        "period": "AFTERNOON DEPARTURES",
+        "entries": []
+    },
+    {
+        "plan_name": "GE CONTINGENCY PLAN: ILFORD LONDON END ENTRY BLOCKED",
+        "period": "MORNING/AFTERNOON ARRIVALS",
+        "entries": [
+            {
+                "train_code": "5V34",
+                "departure_time": "0803 ex LV, 0829 ICS",
+                "origin_destination": "(12 car 321)",
+                "stock": "",
+                "notes": "SV13 driver: divert to Southend Victoria. Another driver required for 1F20 1048 Liverpool St-Braintree"
+            },
+            {
+                "train_code": "5V06",
+                "departure_time": "08+25 ex LV, 08+51 ICS",
+                "origin_destination": "(8 car 317)",
+                "stock": "",
+                "notes": "IL5 driver: divert to Colchester/Southend Victoria. Driver is DTM instructions after 08:51. Stock balancing required."
+            },
+            {
+                "train_code": "5V10",
+                "departure_time": "08+47 ex LV, 09+12 ICS",
+                "origin_destination": "(12 car 360)",
+                "stock": "",
+                "notes": "CR45 driver: divert to Colchester. Driver then finished. Stock balancing required."
+            },
+            {
+                "train_code": "5V16",
+                "departure_time": "09+07 ex LV, 09+34 ICS",
+                "origin_destination": "(12 car 360)",
+                "stock": "",
+                "notes": "IL1 driver. Forms 1N20 11:18 LST – CLT and 2F54 13:38 LST – CET. If crew available divert to Colchester."
+            },
+            {
+                "train_code": "5V18",
+                "departure_time": "09+20 ex LV, 09+44 ICS",
+                "origin_destination": "(8 car 321)",
+                "stock": "",
+                "notes": "SV8 driver: divert to Southend Victoria, then driver to pass back for next working 1K38 11:35 LST – SOV (likely late start incurred on 1K38), unless other driver resource available."
+            },
+            {
+                "train_code": "5V26",
+                "departure_time": "10+25 ex LV, 10+49 ICS",
+                "origin_destination": "(12 car 321)",
+                "stock": "",
+                "notes": "CR4: divert to Colchester. Driver then finished; stock balancing required."
+            },
+            {
+                "train_code": "5V30",
+                "departure_time": "11+42 ex LV, 12+09 ICS",
+                "origin_destination": "(8 car 321)",
+                "stock": "",
+                "notes": "IL6 driver: divert to Colchester/Southend Victoria if crew allows."
+            }
+        ]
+    },
+    {
+        "plan_name": "GE CONTINGENCY PLAN: ILFORD LONDON END ENTRY BLOCKED",
+        "period": "EVENING ARRIVALS",
+        "entries": [
+            {
+                "train_code": "5V54",
+                "departure_time": "21+07 ex LST, 21+43 ICS",
+                "origin_destination": "(12 car 360)",
+                "stock": "",
+                "notes": "IL12 driver: stable in Liverpool Street, driver finished. Stock balancing required. If known about early enough consider terminating 1Y59 at Colchester and stable there. Stock balancing required."
+            }
+        ]
+    },
+    {
+        "plan_name": "WA CONTINGENCY PLAN: ILFORD LONDON END EXIT BLOCKED",
+        "period": "MORNING/AFTERNOON ARRIVALS",
+        "entries": []
+    },
+    {
+        "plan_name": "WA CONTINGENCY PLAN: ILFORD LONDON END EXIT BLOCKED",
+        "period": "EVENING/NIGHT ARRIVALS",
+        "entries": []
+    },
+    {
+        "plan_name": "GE CONTINGENCY PLAN: ILFORD COUNTRY END ENTRY BLOCKED",
+        "period": "MORNING ARRIVALS",
+        "entries": []
+    },
+    {
+        "plan_name": "GE CONTINGENCY PLAN: ILFORD COUNTRY END ENTRY BLOCKED",
+        "period": "EVENING/NIGHT ARRIVALS",
+        "entries": []
+    }
+]
+

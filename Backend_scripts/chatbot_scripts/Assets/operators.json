@@ -1,0 +1,135 @@
+{
+    "train_operators": [
+      {
+        "name": "Avanti West Coast",
+        "website": "https://www.avantiwestcoast.co.uk",
+        "ticket_purchase": "https://www.avantiwestcoast.co.uk/tickets"
+      },
+      {
+        "name": "c2c",
+        "website": "https://www.c2c-online.co.uk",
+        "ticket_purchase": "https://www.c2c-online.co.uk/tickets"
+      },
+      {
+        "name": "Caledonian Sleeper",
+        "website": "https://www.sleeper.scot",
+        "ticket_purchase": "https://www.sleeper.scot/book"
+      },
+      {
+        "name": "Chiltern Railways",
+        "website": "https://www.chilternrailways.co.uk",
+        "ticket_purchase": "https://www.chilternrailways.co.uk/tickets"
+      },
+      {
+        "name": "CrossCountry",
+        "website": "https://www.crosscountrytrains.co.uk",
+        "ticket_purchase": "https://www.crosscountrytrains.co.uk/tickets"
+      },
+      {
+        "name": "East Midlands Railway",
+        "website": "https://www.eastmidlandsrailway.co.uk",
+        "ticket_purchase": "https://www.eastmidlandsrailway.co.uk/tickets"
+      },
+      {
+        "name": "Elizabeth line",
+        "website": "https://www.elizabethline.co.uk",
+        "ticket_purchase": "https://www.elizabethline.co.uk/tickets"
+      },
+      {
+        "name": "Eurostar",
+        "website": "https://www.eurostar.com",
+        "ticket_purchase": "https://www.eurostar.com/tickets"
+      },
+      {
+        "name": "Govia Thameslink Railway",
+        "website": "https://www.thameslinkrailway.com",
+        "ticket_purchase": "https://www.thameslinkrailway.com/tickets"
+      },
+      {
+        "name": "Grand Central",
+        "website": "https://www.grandcentralrail.com",
+        "ticket_purchase": "https://www.grandcentralrail.com/tickets"
+      },
+      {
+        "name": "Greater Anglia",
+        "website": "https://www.greateranglia.co.uk",
+        "ticket_purchase": "https://www.greateranglia.co.uk/tickets-fares/best-fare-finder"
+      },
+      {
+        "name": "Great Northern",
+        "website": "https://www.greatnorthernrail.com",
+        "ticket_purchase": "https://ticket.greatnorthernrail.com/search"
+      },
+      {
+        "name": "Great Western Railway",
+        "website": "https://www.gwr.com",
+        "ticket_purchase": "https://www.gwr.com/tickets"
+      },
+      {
+        "name": "Heathrow Express",
+        "website": "https://www.heathrowexpress.com",
+        "ticket_purchase": "https://www.heathrowexpress.com/tickets"
+      },
+      {
+        "name": "Hull Trains",
+        "website": "https://www.hulltrains.co.uk",
+        "ticket_purchase": "https://www.hulltrains.co.uk/tickets"
+      },
+      {
+        "name": "London North Eastern Railway",
+        "website": "https://www.lner.co.uk",
+        "ticket_purchase": "https://www.lner.co.uk/tickets"
+      },
+      {
+        "name": "London Overground",
+        "website": "https://www.londonoverground.co.uk",
+        "ticket_purchase": "https://www.londonoverground.co.uk/tickets"
+      },
+      {
+        "name": "Merseyrail",
+        "website": "https://www.merseyrail.org",
+        "ticket_purchase": "https://www.merseyrail.org/tickets"
+      },
+      {
+        "name": "Northern Trains",
+        "website": "https://www.northernrailway.co.uk",
+        "ticket_purchase": "https://www.northernrailway.co.uk/tickets"
+      },
+      {
+        "name": "Northern",
+        "website": "https://www.northernrailway.co.uk",
+        "ticket_purchase": "https://www.northernrailway.co.uk/tickets"
+      },
+      {
+        "name": "ScotRail",
+        "website": "https://www.scotrail.co.uk",
+        "ticket_purchase": "https://www.scotrail.co.uk/tickets"
+      },
+      {
+        "name": "Southeastern",
+        "website": "https://www.southeasternrailway.co.uk",
+        "ticket_purchase": "https://www.southeasternrailway.co.uk/tickets"
+      },
+      {
+        "name": "South Western Railway",
+        "website": "https://www.southwesternrailway.com",
+        "ticket_purchase": "https://www.southwesternrailway.com/tickets"
+      },
+      {
+        "name": "TransPennine Express",
+        "website": "https://www.tpexpress.co.uk",
+        "ticket_purchase": "https://www.tpexpress.co.uk/tickets"
+      },
+      {
+        "name": "Transport for Wales Rail",
+        "website": "https://www.tfw.wales",
+        "ticket_purchase": "https://www.tfw.wales/tickets"
+      },
+      {
+        "name": "West Midlands Trains",
+        "website": "https://www.westmidlandsrailway.co.uk",
+        "ticket_purchase": "https://www.westmidlandsrailway.co.uk/tickets"
+      }
+    ]
+  }
+  

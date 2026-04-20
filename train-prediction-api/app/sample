@@ -1,0 +1,83 @@
+# FastAPI app to predict delay using segment-wise chained models
+from fastapi import FastAPI, HTTPException
+from pydantic import BaseModel
+import pandas as pd
+import xgboost as xgb
+import joblib
+import logging
+
+# Configure logging
+logging.basicConfig(level=logging.ERROR)
+logger = logging.getLogger(__name__)
+
+# Load model and encoder (ensure they are saved beforehand)
+segment_models = joblib.load("./segment_models.pkl")
+station_encoder = joblib.load("./station_encoder.pkl")
+
+# Define FastAPI app
+app = FastAPI(title="Train Delay Predictor")
+
+# Define the request schema
+class DelayRequest(BaseModel):
+    current_station: str
+    current_delay: float
+    date_of_service: str  # e.g., "2024-05-01"
+    hour_of_day: int
+    target_station: str
+    day_of_week: int
+    is_weekend: int
+    is_holiday: int
+    actual_travel_time_to_next: float
+    is_peak_hour: int
+    station_order: int
+    station_day_interaction: int
+
+# Define the response schema
+class DelayResponse(BaseModel):
+    predicted_delay: float
+
+# Features used in the model
+features = [
+    'day_of_week', 'is_weekend', 'actual_travel_time_to_next', 'hour_of_day',
+    'is_peak_hour', 'is_holiday', 'station_index', 'is_first_station',
+    'is_last_station', 'previous_arrival_delay', 'cumulative_delay',
+    'prev_delay_1', 'prev_delay_2', 'station_day_interaction'
+]
+
+# Prediction endpoint
+@app.post("/predict", response_model=DelayResponse)
+def predict_delay(request: DelayRequest):
+    try:
+        path = [
+            float(station_encoder.transform([request.current_station])[0]),
+            float(station_encoder.transform([request.target_station])[0])
+        ]
+        segment = f"{path[0]}->{path[1]}"
+
+        if segment not in segment_models:
+            raise HTTPException(status_code=404, detail=f"No model found for segment: {segment}")
+
+        input_row = pd.DataFrame([{
+            'day_of_week': request.day_of_week,
+            'is_weekend': request.is_weekend,
+            'actual_travel_time_to_next': request.actual_travel_time_to_next,
+            'hour_of_day': request.hour_of_day,
+            'is_peak_hour': request.is_peak_hour,
+            'is_holiday': request.is_holiday,
+            'station_index': path[0],
+            'is_first_station': 1,
+            'is_last_station': 1,
+            'previous_arrival_delay': request.current_delay,
+            'cumulative_delay': request.current_delay,
+            'prev_delay_1': request.current_delay,
+            'prev_delay_2': 0.0,
+            'station_day_interaction': request.station_day_interaction
+        }])
+
+        print(f"***********{str(segment_models)}")
+        model = segment_models[segment]
+        prediction = model.predict(input_row)[0]
+        return DelayResponse(predicted_delay=float(prediction))
+
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))

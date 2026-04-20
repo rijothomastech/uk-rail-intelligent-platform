@@ -1,0 +1,179 @@
+{
+  "contingency_code": "GE01",
+  "title": "Partial Line Blockage Between Liverpool Street and Stratford",
+  "plan_version": 6,
+  "type": "Partial",
+  "affected_section": [
+    "Liverpool Street",
+    "Stratford"
+  ],
+  "page_range": [
+    11,
+    14
+  ],
+  "service_schedule": {
+    "running_as_booked": {
+      "AM_PEAK": {
+        "Greater Anglia G/E Services": "6 per hour",
+        "MTR Crossrail Services": "6 per hour"
+      },
+      "PM_PEAK": {
+        "Greater Anglia G/E Services": "6 per hour",
+        "MTR Crossrail Services": "6 per hour"
+      },
+      "OFF_PEAK": {
+        "Greater Anglia G/E Services": "6 per hour",
+        "MTR Crossrail Services": "6 per hour"
+      }
+    },
+    "amended_services": {
+      "AM_PEAK": {
+        "Greater Anglia Braintree Shuttle": [
+          "1 per hour",
+          "Braintree - Witham shuttle"
+        ],
+        "Greater Anglia Harwich Shuttle": [
+          "1 per hour",
+          "Manningtree - Harwich shuttle"
+        ],
+        "Greater Anglia Southminster Shuttle": [
+          "1 per hour",
+          "Southminster - Wickford shuttle"
+        ]
+      },
+      "PM_PEAK": {
+        "Greater Anglia Braintree Shuttle": [
+          "1 per hour",
+          "Braintree - Witham shuttle"
+        ],
+        "Greater Anglia Harwich Shuttle": [
+          "1 per hour",
+          "Manningtree - Harwich shuttle"
+        ],
+        "Greater Anglia Southminster Shuttle": [
+          "1 per hour",
+          "Southminster - Wickford shuttle"
+        ]
+      },
+      "OFF_PEAK": {
+        "Greater Anglia Braintree Shuttle": [
+          "1 per hour",
+          "Braintree - Witham shuttle"
+        ],
+        "Greater Anglia Harwich Shuttle": [
+          "1 per hour",
+          "Manningtree - Harwich shuttle"
+        ],
+        "Greater Anglia Southminster Shuttle": [
+          "1 per hour",
+          "Southminster - Wickford shuttle"
+        ]
+      }
+    },
+    "cancelled": {
+      "AM_PEAK": [
+        "All Greater Anglia services affected by this problem will be subject to cancellation and short notice alterations",
+        "All MTR Crossrail services affected by this problem will be subject to cancellation and short notice alterations"
+      ],
+      "PM_PEAK": [
+        "All Greater Anglia services affected by this problem will be subject to cancellation and short notice alterations",
+        "All MTR Crossrail services affected by this problem will be subject to cancellation and short notice alterations"
+      ],
+      "OFF_PEAK": [
+        "All Greater Anglia services affected by this problem will be subject to cancellation and short notice alterations",
+        "All MTR Crossrail services affected by this problem will be subject to cancellation and short notice alterations"
+      ]
+    }
+  },
+  "instructions_to_signallers_controllers": [
+    "When diverting mains to electrics etc, priority should always be given to the TOC on the unaffected lines...eg GA for Issues on the electric lines & MTR for issues on the main lines",
+    "For those 2Wxx services running with reduced stops the principles are: Keep booked 2Wxx headcodes. This best for workload on signaller, controllers and customer service.",
+    "Down road - Trains running with reduced stops as per the plan - xx10, xx30, xx50 ex Liverpool St, Trains running all stations as booked xx00, xx20, xx40 ex Liverpool St.",
+    "Up road \u2013 Trains running with reduced stops as per the plan - xx04, xx24, xx44 ex Shenfield, Trains running all stations as booked xx14, xx34, xx54 ex Shenfield."
+  ],
+  "operational_resources_required": [
+    "MOM\u2019s or Maintenance staff at either end of the affected section where trains are crossing mains to electrics / electrics to mains to ensure that someone is on site should there be issues with pointwork."
+  ],
+  "critical_infrastructure": {
+    "points": "All points between Liverpool Street and Bethnal Green could have an impact on the implementation of this plan"
+  },
+  "customer_service_staff_deployment": {
+    "tfl_rail": [
+      "Dependant on delays ,CSL2 and line status to be declared by TFL control",
+      "Dependant on delays, TFL Rail staff to follow TFL\u2019s PIDD local delivery plan",
+      "Dependant on delays, CAT Team to be deployed where necessary to assist staff and customers."
+    ],
+    "greater_anglia": [
+      "CSL2 mobilised East and West via on-call structure",
+      "HQ staff support to Liverpool Street for evening peak",
+      "RPIs and MTST support at Liverpool Street, Stratford and Shenfield",
+      "Request Driver Manager to Liverpool Street, Stratford and Shenfield via On-Call Operations East",
+      "Advise contingency plan on traincrew information monitors (TIM) ) in the following traincrew depots: Liverpool Street, Colchester, Clacton,  Ilford, Southend, Ipswich and Norwich",
+      "Last shuttle train at Wickford must be held to connect with last down services for Southend"
+    ]
+  },
+  "alternative_transport": [
+    "London Buses via any reasonable route, including Buses 25 and 86 between Stratford and Ilford",
+    "London Underground via any reasonable route",
+    "Greater Anglia services between Liverpool Street and Shenfield",
+    "TfL Rail services between Liverpool St and Shenfield",
+    "c2c services between Fenchurch Street and Southend Central via Barking and Upminster",
+    "London Overground services via any reasonable route",
+    "London Overground services between Romford and Upminster",
+    "Great Northern services between King's Cross and Cambridge / Ely (journey time 45 minutes to Cambridge, 65 minutes to Ely)"
+  ],
+  "customer_message": {
+    "tfl_rail": {
+      "description": "Minor/severe delays. Amended service between Stratford and Gidea Park.",
+      "valid_tickets": [
+        "London Buses",
+        "London Underground",
+        "DLR",
+        "London Overground",
+        "Abellio Greater Anglia",
+        "c2c services"
+      ]
+    },
+    "greater_anglia": {
+      "status": "Delays or cancellations due to [delay reason].",
+      "affected_services": [
+        "Liverpool Street \u2194 Braintree",
+        "Chelmsford",
+        "Witham",
+        "Colchester",
+        "Colchester Town",
+        "Harwich",
+        "Southminster"
+      ],
+      "ticket_acceptance": [
+        "London Buses and Underground on reasonable routes",
+        "TfL Rail",
+        "c2c"
+      ],
+      "special_notice": "Customers can use London Underground Central line with GA tickets"
+    }
+  },
+  "electronic_information": {
+    "greater_anglia": {
+      "timestamp": "xx:xx",
+      "status_summary": "1 of the 2 lines London-bound/Stratford-bound is closed. Assessment and reopening in progress.",
+      "service_note": "Reduced train service to/from London Liverpool Street",
+      "route_summaries": {
+        "London \u2013 Southend/Southminster": "20-minute frequency. Shuttle at Wickford.",
+        "London \u2013 Chelmsford, Colchester, Clacton, Ipswich, Norwich": "Reduced service. Change at Colchester for Harwich.",
+        "All other GA routes": "Good service."
+      }
+    },
+    "mtr_crossrail": {
+      "timestamp": "xx:xx",
+      "service_summary": "Ten-minute frequency London\u2013Shenfield stopping services. GA tickets accepted on Underground and buses."
+    }
+  },
+  "internal_message": {
+    "note": "GE01 in operation. With/without amendments.",
+    "freight": "Eastbound freight held at Westbourne Rd Jn until path identified. Liaise with SSM Upminster."
+  },
+  "estimated_journey_delay": "Up to [xx] minutes",
+  "version_date": "May 2017",
+  "issue": 6
+}

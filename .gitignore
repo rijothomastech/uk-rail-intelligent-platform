@@ -1,0 +1,92 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+Frontend_scripts/node_modules/
+
+# Ignore virtual environment folders
+Backend_scripts/venv/
+Backend_scripts/venv/Lib
+.env/
+ENV/
+env/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Python Bytecode and Caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+
+
+# Environment Variables
+.env
+.env.*
+
+# PyCharm Specific
+.idea/
+*.iml
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Logs and Debug Files
+*.pid
+
+# OS Files
+Thumbs.db
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# mypy, Pyre, Pytype
+.mypy_cache/
+.pyre/
+.pytype/
+
+# VS Code Settings (Optional, if you use VS Code alongside)
+.vscode/
+
+# Coverage Reports
+htmlcov/
+.coverage
+coverage.xml
+*.cover
+
+# Testing Artifacts
+.tox/
+.nox/
+.pytest_cache/
+
+# Dependencies
+pip-log.txt
+pip-delete-this-directory.txt
+
+# FastAPI Static or Temp Files (if any)
+static/
+media/
+

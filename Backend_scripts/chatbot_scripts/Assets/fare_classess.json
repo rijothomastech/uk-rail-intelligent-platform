@@ -1,0 +1,12 @@
+{
+    "anytime return" : "SOR",
+    "off-peak return" : "SVR",
+    "super off-peak return" : "SSR",
+    "off-peak day return" : "CDR",
+    "anytime day return" : "SDR",
+    "off-peak single" : "SVS",
+    "anytime single" : "SOS",
+    "super off-peak single" : "SSS",
+    "advanced" : "ADV",
+    "rover season" : "RTE"
+}
